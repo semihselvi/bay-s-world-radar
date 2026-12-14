@@ -1,0 +1,158 @@
+[
+  {
+    "id": "tr01",
+    "source": "tr",
+    "text": "Lefkoşa'da planlı elektrik kesintisi 09:00 ile 12:00 arasında uygulanacak.",
+    "refs": {
+      "en": "A scheduled power outage in Nicosia will take place between 09:00 and 12:00.",
+      "ru": "В Никосии плановое отключение электроэнергии продлится с 09:00 до 12:00."
+    },
+    "numbers": [
+      "09:00",
+      "12:00"
+    ]
+  },
+  {
+    "id": "tr02",
+    "source": "tr",
+    "text": "Merkez Bankası faiz oranını değiştirmedi. Karar oy çokluğuyla alındı.",
+    "refs": {
+      "en": "The central bank kept the interest rate unchanged. The decision was made by a majority vote.",
+      "ru": "Центральный банк оставил процентную ставку без изменений. Решение принято большинством голосов."
+    }
+  },
+  {
+    "id": "tr03",
+    "source": "tr",
+    "text": "Gazimağusa'da 3 kişinin yaralandığı bildirildi. Polis olayla ilgili soruşturma başlattı.",
+    "refs": {
+      "en": "Three people were reported injured in Famagusta. Police launched an investigation into the incident.",
+      "ru": "Сообщается, что в Фамагусте пострадали 3 человека. Полиция начала расследование происшествия."
+    },
+    "numbers": [
+      "3"
+    ]
+  },
+  {
+    "id": "tr04",
+    "source": "tr",
+    "text": "Belediye, su kesintisinin giderildiğini ancak bazı bölgelerde basıncın düşük olabileceğini açıkladı.",
+    "refs": {
+      "en": "The municipality announced that the water outage had been resolved but pressure might be low in some areas.",
+      "ru": "Муниципалитет сообщил, что перебои с водоснабжением устранены, однако в некоторых районах давление может оставаться низким."
+    }
+  },
+  {
+    "id": "tr05",
+    "source": "tr",
+    "text": "Yeni akaryakıt tarifesi 15 Aralık'ta yürürlüğe girecek. Motorinin litre fiyatı 72 TL olarak belirlendi.",
+    "refs": {
+      "en": "The new fuel tariff will take effect on 15 December. The price of diesel was set at 72 Turkish lira per litre.",
+      "ru": "Новый тариф на топливо вступит в силу 15 декабря. Цена дизельного топлива установлена на уровне 72 турецких лир за литр."
+    },
+    "numbers": [
+      "15",
+      "72"
+    ]
+  },
+  {
+    "id": "tr06",
+    "source": "tr",
+    "text": "Taraflar henüz bir anlaşmaya varmadı. Görüşmelerin gelecek hafta devam etmesi bekleniyor.",
+    "refs": {
+      "en": "The parties have not yet reached an agreement. Talks are expected to continue next week.",
+      "ru": "Стороны пока не достигли соглашения. Ожидается, что переговоры продолжатся на следующей неделе."
+    }
+  },
+  {
+    "id": "tr07",
+    "source": "tr",
+    "text": "Girne'de düzenlenecek konser için biletler satışa çıktı. Etkinliğin geliri derneğe bağışlanacak.",
+    "refs": {
+      "en": "Tickets for the concert in Kyrenia have gone on sale. Proceeds from the event will be donated to the association.",
+      "ru": "Началась продажа билетов на концерт в Кирении. Выручка от мероприятия будет передана ассоциации в качестве пожертвования."
+    }
+  },
+  {
+    "id": "tr08",
+    "source": "tr",
+    "text": "Ercan Havalimanı'ndan kalkması planlanan uçuş iptal edilmedi; 45 dakika gecikmeli gerçekleştirilecek.",
+    "refs": {
+      "en": "The flight scheduled to depart from Ercan Airport has not been cancelled; it will depart 45 minutes late.",
+      "ru": "Рейс из аэропорта Эрджан не отменён; он будет выполнен с задержкой в 45 минут."
+    },
+    "numbers": [
+      "45"
+    ]
+  },
+  {
+    "id": "tr09",
+    "source": "tr",
+    "text": "Bakanlık, sosyal medyada dolaşan iddiaların doğrulanmadığını ve resmi açıklamanın daha sonra yapılacağını bildirdi.",
+    "refs": {
+      "en": "The ministry said that the claims circulating on social media had not been verified and that an official statement would be issued later.",
+      "ru": "Министерство сообщило, что распространяемые в соцсетях утверждения не подтверждены и официальное заявление будет сделано позднее."
+    }
+  },
+  {
+    "id": "en01",
+    "source": "en",
+    "text": "The Cyprus talks are expected to resume next month, but no date has been confirmed.",
+    "refs": {
+      "tr": "Kıbrıs görüşmelerinin gelecek ay yeniden başlaması bekleniyor ancak herhangi bir tarih doğrulanmadı.",
+      "ru": "Ожидается, что переговоры по Кипру возобновятся в следующем месяце, однако дата пока не подтверждена."
+    }
+  },
+  {
+    "id": "en02",
+    "source": "en",
+    "text": "The municipality said that 12 streets would be closed temporarily due to roadworks.",
+    "refs": {
+      "tr": "Belediye, yol çalışmaları nedeniyle 12 sokağın geçici olarak kapatılacağını açıkladı.",
+      "ru": "Муниципалитет сообщил, что 12 улиц будут временно закрыты из-за дорожных работ."
+    },
+    "numbers": [
+      "12"
+    ]
+  },
+  {
+    "id": "en03",
+    "source": "en",
+    "text": "The fire was brought under control. Authorities said there were no injuries.",
+    "refs": {
+      "tr": "Yangın kontrol altına alındı. Yetkililer yaralanan olmadığını açıkladı.",
+      "ru": "Пожар взят под контроль. Власти сообщили, что пострадавших нет."
+    }
+  },
+  {
+    "id": "ru01",
+    "source": "ru",
+    "text": "В Кирении ожидается усиление ветра. Власти призвали жителей соблюдать осторожность.",
+    "refs": {
+      "tr": "Girne'de rüzgârın şiddetlenmesi bekleniyor. Yetkililer bölge sakinlerini dikkatli olmaya çağırdı.",
+      "en": "Stronger winds are expected in Kyrenia. Authorities urged residents to exercise caution."
+    }
+  },
+  {
+    "id": "ru02",
+    "source": "ru",
+    "text": "Стоимость билета составит 25 евро. Вход для детей младше 6 лет бесплатный.",
+    "refs": {
+      "tr": "Bilet fiyatı 25 avro olacak. 6 yaşından küçük çocuklar için giriş ücretsiz.",
+      "en": "The ticket will cost 25 euros. Admission is free for children under 6."
+    },
+    "numbers": [
+      "25",
+      "6"
+    ]
+  },
+  {
+    "id": "ru03",
+    "source": "ru",
+    "text": "Полиция не подтвердила информацию о задержании. Расследование продолжается.",
+    "refs": {
+      "tr": "Polis, gözaltına alınma bilgisini doğrulamadı. Soruşturma sürüyor.",
+      "en": "Police did not confirm the reports of a detention. The investigation is ongoing."
+    }
+  }
+]
