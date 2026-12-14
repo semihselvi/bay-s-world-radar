@@ -9,17 +9,24 @@ permissions:
   contents: read
 jobs:
   benchmark:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
+      - name: Set up Python 3.11
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
       - name: Install CPU dependencies
         run: |
-          python3 -m venv .venv
+          python --version
+          python -m venv .venv
           .venv/bin/pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
           .venv/bin/pip install transformers==4.55.4 sentencepiece==0.2.1 sacrebleu==2.5.1
+          .venv/bin/pip check
+          .venv/bin/python -c "import torch, transformers, sentencepiece; print(torch.__version__, transformers.__version__, sentencepiece.__version__); assert torch.version.cuda is None"
       - name: Check test cases
         run: .venv/bin/python benchmark.py --check
       - name: Run real translations
