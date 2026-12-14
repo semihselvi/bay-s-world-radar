@@ -1,0 +1,32 @@
+name: NAPANN translation benchmark (CPU)
+on:
+  push:
+    branches:
+      - lab/napann-translation
+    paths:
+      - '.github/workflows/napann-translation-test.yml'
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install CPU dependencies
+        run: |
+          python3 -m venv .venv
+          .venv/bin/pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          .venv/bin/pip install transformers==4.55.4 sentencepiece==0.2.1 sacrebleu==2.5.1
+      - name: Check test cases
+        run: .venv/bin/python benchmark.py --check
+      - name: Run real translations
+        run: .venv/bin/python benchmark.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: translation-results
+          path: results/
+          if-no-files-found: error
+          retention-days: 7
